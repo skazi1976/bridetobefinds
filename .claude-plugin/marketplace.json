@@ -1,0 +1,15 @@
+{
+  "name": "bridetobefinds",
+  "owner": {
+    "name": "Bride To Be Finds",
+    "email": "shop@alifindme.com"
+  },
+  "description": "Bride To Be Finds: search bachelorette and wedding products and read planning guides from Claude Code.",
+  "plugins": [
+    {
+      "name": "bridetobefinds",
+      "source": "./",
+      "description": "Search bachelorette, hen party, bridal shower and wedding products on AliExpress in any language, with prices for your delivery country and honest labels, and read Bride To Be Finds' planning guides (remote MCP server, no account)."
+    }
+  ]
+}
