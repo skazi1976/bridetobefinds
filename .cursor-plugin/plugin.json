@@ -1,0 +1,25 @@
+{
+  "name": "bridetobefinds",
+  "displayName": "Bride To Be Finds",
+  "version": "1.0.0",
+  "description": "Search bachelorette, hen party, bridal shower and wedding products on AliExpress in any language, with prices for your delivery country and honest labels, and read Bride To Be Finds' planning guides (remote MCP server, no account).",
+  "author": {
+    "name": "Bride To Be Finds",
+    "email": "shop@alifindme.com"
+  },
+  "homepage": "https://bridetobefinds.com/mcp",
+  "repository": "https://github.com/skazi1976/bridetobefinds",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "wedding",
+    "bachelorette",
+    "hen-party",
+    "bridal-shower",
+    "wedding-decorations",
+    "aliexpress",
+    "shopping",
+    "product-search",
+    "mcp"
+  ]
+}
